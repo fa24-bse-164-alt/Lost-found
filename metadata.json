@@ -1,0 +1,6 @@
+{
+  "name": "University Lost & Found",
+  "description": "A multi-screen Lost & Found web application with 3D background, student and admin portals, chat, search, and post management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
